@@ -1,4 +1,4 @@
-![Hey, I'm Ivan. Engineering Manager at T-Bank. A black cat watches the sunset over a pixel city.](./assets/sunset.svg)
+![Hey, I'm Ivan. Engineering Manager at T-Bank. A black cat watches the sunset over a pixel city.](./assets/sunset-engineering-manager.svg)
 
 I’m an **Engineering Manager** at **T-Bank**. Before that, I was a **Senior Java Backend Developer**. I still have a soft spot for bugs that only show up when two things happen at once.
 

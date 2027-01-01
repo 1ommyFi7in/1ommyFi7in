@@ -1,6 +1,6 @@
-![Hey, I'm Ivan. Java Backend at T-Bank. A black cat watches the sunset over a pixel city.](./assets/sunset.svg)
+![Hey, I'm Ivan. Engineering Manager at T-Bank. A black cat watches the sunset over a pixel city.](./assets/sunset.svg)
 
-I build Java services at **T-Bank**. I’m drawn to the bugs that only show up when two things happen at once.
+I’m an **Engineering Manager** at **T-Bank**. Before that, I was a **Senior Java Backend Developer**. I still have a soft spot for bugs that only show up when two things happen at once.
 
 After hours, I code for fun. Most of my side projects start with *“I wish there were a shortcut for that.”* Sometimes I end up building an entire Mac app to save myself three clicks.
 

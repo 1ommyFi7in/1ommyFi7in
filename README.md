@@ -1,7 +1,10 @@
-![Иван Березуцкий · Java Backend](./assets/railway.jpg)
+![Hey, I'm Ivan. Java Backend at T-Bank. A black cat watches the sunset over a pixel city.](./assets/sunset.svg)
 
-Привет, я **Иван**. Разрабатываю бэкенд на Java в **Т-Банке**. Ещё пишу на Go и делаю приложения для macOS на SwiftUI.
+I build Java services at **T-Bank**. I’m drawn to the bugs that only show up when two things happen at once.
 
-Мне интересно всё, что происходит между нажатием клавиши и записью в PostgreSQL. В бэкенде люблю разбираться, как несколько запросов одновременно меняют одни и те же данные. В интерфейсах ищу способ свести привычное действие к паре нажатий.
+After hours, I code for fun. Most of my side projects start with *“I wish there were a shortcut for that.”* Sometimes I end up building an entire Mac app to save myself three clicks.
 
-Особенно люблю софт, который работает без интернета и хранит данные на моём Mac.
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/pocket.svg">
+  <img width="100%" src="./assets/inventory.svg" alt="My inventory — Java, Spring, PostgreSQL, Docker, Go, Swift, Git and IntelliJ IDEA">
+</picture>
